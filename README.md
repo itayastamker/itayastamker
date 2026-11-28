@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Itay Astamker 👋
 
-<!--
-**itayastamker/itayastamker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student · Aspiring Software Engineer · Israel**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a second-year Computer Science student at the College of Management Academic Studies, interested in software engineering, algorithms, and solving real-world problems.
+
+My background in military leadership has strengthened my teamwork, problem-solving, and decision-making skills. I'm now focused on turning my academic knowledge into practical software development experience.
+
+## Languages & Technologies
+
+![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white)
+
+## Core Knowledge
+
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- Relational Databases
+- Problem Solving
+
+## Current Focus
+
+- Building practical software projects
+- Expanding my software engineering skills
+- Seeking student software development positions and internships
+
+---
+
+*Open to learning, collaboration, and new opportunities.*
