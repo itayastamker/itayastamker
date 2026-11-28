@@ -28,6 +28,10 @@ My background in military leadership has strengthened my teamwork, problem-solvi
 - Expanding my software engineering skills
 - Seeking student software development positions and internships
 
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itayastamker/)
+
 ---
 
 *Open to learning, collaboration, and new opportunities.*
